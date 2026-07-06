@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>부산우유</title>
+
+  <link rel="icon" href="../img/main/favicon.svg">
+
+  <link rel="stylesheet" href="../css/import.css">
+
+  <script defer src="../js/jquery-4.0.0.min.js"></script>
+  <script defer src="../js/swiper-bundle.min.js"></script>
+  <script defer src="../js/common.js"></script>
+</head>
+<body>
+  <div id="wrap">
+    <header id="header">
+      <div class="inner">
+        <h1 class="logo"><a href="main.html"><img src="../img/main/LOGO.svg" alt="부산우유로고"></a></h1>
+
+        <nav class="gnb">
+          <ul>
+            <li>
+              <a href="product-category1.html">제품</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>제품</strong>
+                  <p>신선한 원유로 만든<br>다양한 제품을 만나보세요!</p>
+                  <a href="product-category1.html" class="all-btn">전체 제품 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="product-category1.html">전체 제품 <span>›</span></a></li>
+                  <li><a href="product-category2.html">우유 <span>›</span></a></li>
+                  <li><a href="product-category3.html">가공유 <span>›</span></a></li>
+                  <li><a href="product-category4.html">발효유 <span>›</span></a></li>
+                  <li><a href="product-category5.html">두유 음료 <span>›</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <li>
+              <a href="brand-story.html">브랜드</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>브랜드</strong>
+                  <p>60년을 이어온<br>부산우유의 이야기</p>
+                  <a href="brand-story.html" class="all-btn">브랜드 스토리 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="brand-story.html">브랜드 스토리 <span>›</span></a></li>
+                  <li><a href="brand-heritage.html">브랜드 헤리티지 <span>›</span></a></li>
+                  <li><a href="brand-process.html">생산 공정& 품질 관리 <span>›</span></a></li>
+                  <li><a href="brand-society.html">지역사회와 함께 <span>›</span></a></li>
+                  <li><a href="brand-map.html">오시는 길 <span>›</span></a></li>
+                </ul>
+              </div>            
+            </li>
+
+            <li>
+              <a href="life.html">라이프</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>라이프</strong>
+                  <p>건강한 하루를 시작하는<br>가장 맛있는 선택</p>
+                  <a href="life.html" class="all-btn">라이프 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="life-recipe1.html">우유 레시피 <span>›</span></a></li>
+                  <li><a href="life-experience.html">체험공간 <span>›</span></a></li>
+                  <li><a href="life-subscription.html">정기구독 신청 <span>›</span></a></li>
+                  <li><a href="life-today.html">오늘의 부산우유 <span>›</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="active">
+              <a href="community-news.html">커뮤니티</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>커뮤니티</strong>
+                  <p>부산우유의 최신 소식과<br>이벤트를 확인하세요</p>
+                  <a href="community-news.html" class="all-btn">부산우유 소식 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="community-news.html">부산우유 소식 <span>›</span></a></li>
+                  <li><a href="community-support.html">고객지원 <span>›</span></a></li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </nav> 
+
+        <div class="util">
+
+          <div class="menu-wrap">
+
+            <button class="menu-btn" type="button">
+              <img src="../img/main/menubar.svg" alt="전체메뉴">
+            </button>
+
+            <div class="all-menu">
+
+              <div class="all-menu-left">
+                <ul>
+                  <li>제품</li>
+                  <li>브랜드</li>
+                  <li>라이프</li>
+                  <li>커뮤니티</li>
+                </ul>
+              </div>
+
+              <div class="all-menu-right">
+
+                <div class="menu-row">
+                  <a href="product-category1.html">전체 제품</a>
+                  <a href="product-category2.html">우유</a>
+                  <a href="product-category3.html">가공유</a>
+                  <a href="product-category4.html">발효유</a>
+                  <a href="product-category5.html">두유 음료</a>
+                </div>
+
+                <div class="menu-row">
+                  <a href="brand-story.html">브랜드 스토리</a>
+                  <a href="brand-heritage.html">브랜드 헤리티지</a>
+                  <a href="brand-process.html">생산 공정 & 품질 관리</a>
+                  <a href="brand-society.html">지역사회와 함께</a>
+                  <a href="brand-map.html">오시는 길</a>
+                </div>
+
+                <div class="menu-row">
+                  <a href="life.html">라이프</a>
+                  <a href="life-recipe1.html">우유 레시피</a>
+                  <a href="life-experience.html">체험 공간</a>
+                  <a href="life-subscription.html">정기구독 신청</a>
+                  <a href="life-today.html">오늘의 부산우유</a>
+                </div>
+
+                <div class="menu-row">
+                  <a href="community-news.html">부산우유 소식</a>
+                  <a href="community-support.html">고객지원</a>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </header>
+    
+    <div class="sub-container community">
+      <section class="faq-sec">
+        <div class="inner">
+          <div class="sec-title">
+            <span>01</span>
+            <h2><em>FAQ</em>자주묻는 질문</h2>
+          </div>
+
+          <ul class="faq-card-list">
+            <li data-faq="faq1">
+              <div class="faq-card">
+                <img class="faq-icon" src="../img/community/community-support-img/faq1.png" alt="">
+                <strong>01</strong>
+                <p>배송 지역은<br>어디인가요?</p>
+
+                <button type="button" class="faq-arrow">
+                  <img src="../img/community/community-support-img/open.svg" alt="열기">
+                </button>
+              </div>
+            </li>
+
+            <li data-faq="faq2">
+              <div class="faq-card">
+                <img class="faq-icon" src="../img/community/community-support-img/faq2.png" alt="">
+                <strong>02</strong>
+                <p>제품 유통기한은<br>어떻게 되나요?</p>
+
+                <button type="button" class="faq-arrow">
+                  <img src="../img/community/community-support-img/open.svg" alt="열기">
+                </button>
+              </div>
+            </li>
+
+            <li data-faq="faq3">
+              <div class="faq-card">
+                <img class="faq-icon" src="../img/community/community-support-img/faq3.png" alt="">
+                <strong>03</strong>
+                <p>배송 시간은<br>언제 인가요?</p>
+
+                <button type="button" class="faq-arrow">
+                  <img src="../img/community/community-support-img/open.svg" alt="열기">
+                </button>
+              </div>
+            </li>
+
+            <li data-faq="faq4">
+              <div class="faq-card">
+                <img class="faq-icon" src="../img/community/community-support-img/faq4.png" alt="">
+                <strong>04</strong>
+                <p>결제 방법은<br>무엇이 있나요?</p>
+
+                <button type="button" class="faq-arrow">
+                  <img src="../img/community/community-support-img/open.svg" alt="열기">
+                </button>
+              </div>
+            </li>
+          </ul>
+
+          <div class="faq-answer-wrap">
+            <div class="faq-answer" id="faq1">
+              <div class="answer-left">
+                <strong>01</strong>
+                <h3>배송 지역은<br>어디인가요?</h3>
+              </div>
+
+              <div class="answer-right">
+                <h4>부산우유는 가장 신선한 상태로 가정까지 안전하게 배송해 드립니다.</h4>
+
+                <dl>
+                  <dt>배송 가능 지역</dt>
+                  <dd>부산광역시 전 지역 (일부 도서산간 지역 제외)</dd>
+                  <dd>울산광역시 및 경상남도 주요 지역</dd>
+
+                  <dt>우리 동네 배송 확인 방법</dt>
+                  <dd>우측 상단의 [배송지 검색] 메뉴에서 지번/도로명 주소를 입력하시면 정확한 배송 가능 여부와 담당 고객센터를 확인하실 수 있습니다.</dd>
+
+                  <dt>주소지 변경 안내</dt>
+                  <dd>이사 또는 직장 이전으로 배송지를 변경하셔야 하는 경우, 배송 희망일 최소 2일 전까지 [마이페이지 > 배송지 관리]에서 변경해 주셔야 차질 없이 배송됩니다.</dd>
+                </dl>
+              </div>
+            </div>
+
+            <div class="faq-answer" id="faq2">
+              <div class="answer-left">
+                <strong>02</strong>
+                <h3>제품 유통기한은<br>어떻게 되나요?</h3>
+              </div>
+
+              <div class="answer-right">
+                <h4>부산우유의 모든 제품은 제조일로부터 냉장 보관 시 일정 기간 동안 신선하게 드실 수 있습니다.</h4>
+
+                <dl>
+                  <dt>주요 제품별 유통기한 (냉장 보관 기준)</dt>
+                  <dd>흰우유 (900ml) : 제조일로부터 7일</dd>
+                  <dd>가공유 / 발효유 : 제품별 상이 (상세 페이지 참고)</dd>
+
+                  <dt>유통기한 확인 방법</dt>
+                  <dd>유통기한은 제품 용기 상단 또는 전면에 별도로 표시되어 있습니다.</dd>
+
+                  <dt>보관 시 주의사항</dt>
+                  <dd>반드시 0~10℃ 냉장 보관을 유지해 주시고, 개봉 후에는 유통기한 내 가능한 한 빨리 드시기 바랍니다.</dd>
+                </dl>
+              </div>
+            </div>
+
+            <div class="faq-answer" id="faq3">
+              <div class="answer-left">
+                <strong>03</strong>
+                <h3>배송 시간은<br>언제 인가요?</h3>
+              </div>
+
+              <div class="answer-right">
+                <h4>고객님의 아침을 신선하게 시작할 수 있도록 새벽 배송을 원칙으로 합니다.</h4>
+
+                <dl>
+                  <dt>기본 배송 시간</dt>
+                  <dd>오전 00:00 ~ 오전 07:00 사이 순차 배송 (지역 담당 대리점의 노선에 따라 배송 시간대는 상이할 수 있습니다.)</dd>
+
+                  <dt>배송 요일 선택</dt>
+                  <dd>월/수/금 또는 화/목/토 등 고객님이 원하시는 요일을 지정하여 정기 배송을 받으실 수 있습니다.</dd>
+
+                  <dt>공휴일 배송 안내</dt>
+                  <dd>일요일 및 법정 공휴일은 배송되지 않으며, 해당 물량은 전날 확대 배송되거나 다음 배송일로 자동 연기됩니다. (사전 안내 팝업 참조)</dd>
+                </dl>
+              </div>
+            </div>
+
+            <div class="faq-answer" id="faq4">
+              <div class="answer-left">
+                <strong>04</strong>
+                <h3>결제 방법은<br>무엇이 있나요?</h3>
+              </div>
+
+              <div class="answer-right">
+                <h4>고객님의 편의를 위해 다양한 결제 방식을 지원하고 있습니다.</h4>
+
+                <dl>
+                  <dt>정기 음용 결제 (자동이체)</dt>
+                  <dd>신용카드 자동결제 : 매월 지정하신 결제일에 카드 승인</dd>
+                  <dd>계좌 자동이체 (CMS) : 매월 지정하신 이체일에 통장 출금</dd>
+
+                  <dt>일반 결제 (단건 구매 및 선납)</dt>
+                  <dd>신용/체크카드, 실시간 계좌이체, 무통장 입금</dd>
+
+                  <dt>간편 결제 지원</dt>
+                  <dd>네이버페이, 카카오페이, 토스페이, 삼성페이</dd>
+
+                  <dt>영수증 및 증빙 서류</dt>
+                  <dd>마이페이지 내 [결제 내역 관리]에서 현금영수증 신청 및 매출전표 출력이 가능합니다.</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- faq-sec -->
+
+      <section class="support-sec">
+        <div class="inner">
+          <div class="sec-title">
+            <span>02</span>
+            <h2>고객 지원</h2>
+          </div>
+
+          <div class="support-box">
+            <div class="support-tab">
+              <button type="button" class="active" data-support="faq">FAQ</button>
+              <button type="button" data-support="qna">1 : 1 문의하기</button>
+            </div>
+
+            <div class="support-content active" id="faq">
+              <div class="support-search">
+                <input type="text" placeholder="궁금한 내용을 검색해 보세요.">
+                <button type="button">
+                  <img src="../img/community/community-support-img/search2.svg" alt="검색">
+                </button>
+              </div>
+
+              <ul class="support-list">
+                <li>
+                  <button type="button" class="question">
+                    <strong>01. 주문 내용을 변경하거나 취소할 수 있나요?</strong>
+                    <span class="support-arrow">
+                      <img src="../img/community/community-support-img/open2.svg" alt="열기">
+                    </span>
+                  </button>
+                  <div class="answer">
+                    <p>배송 시작 전인 경우 [마이페이지 &gt; 주문/배송 조회]에서 직접 변경 및 취소가 가능합니다.</p>
+                    <p>단, 배송 당일 새벽에는 취소가 어려우니 변경 사항은 전날까지 반영해 주세요.</p>
+                  </div>
+                </li>
+
+                <li>
+                  <button type="button" class="question">
+                    <strong>02. 정기배송을 잠시 미루거나 건너뛸 수 있나요?</strong>
+                    <span class="support-arrow">
+                      <img src="../img/community/community-support-img/open2.svg" alt="열기">
+                    </span>
+                  </button>
+                  <div class="answer">
+                    <p>마이페이지에서 정기배송 일정을 변경하거나 일시 정지할 수 있습니다.</p>
+                  </div>
+                </li>
+
+                <li>
+                  <button type="button" class="question">
+                    <strong>03. 빈 우유 팩이나 주머니는 어떻게 처리하나요?</strong>
+                    <span class="support-arrow">
+                      <img src="../img/community/community-support-img/open2.svg" alt="열기">
+                    </span>
+                  </button>
+                  <div class="answer">
+                    <p>내용물을 비우고 깨끗하게 헹군 뒤 분리배출해 주세요.</p>
+                  </div>
+                </li>
+
+                <li>
+                  <button type="button" class="question">
+                    <strong>04. 회원정보(연락처, 이메일)는 어디서 변경하나요?</strong>
+                    <span class="support-arrow">
+                      <img src="../img/community/community-support-img/open2.svg" alt="열기">
+                    </span>
+                  </button>
+                  <div class="answer">
+                    <p>[마이페이지 &gt; 회원정보 수정]에서 변경할 수 있습니다.</p>
+                  </div>
+                </li>
+
+                <li>
+                  <button type="button" class="question">
+                    <strong>05. 현금영수증 발행이나 세금계산서 신청이 가능한가요?</strong>
+                    <span class="support-arrow">
+                      <img src="../img/community/community-support-img/open2.svg" alt="열기">
+                    </span>
+                  </button>
+                  <div class="answer">
+                    <p>결제 내역에서 현금영수증 또는 증빙 서류를 신청할 수 있습니다.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="support-content" id="qna">
+              <div class="inquiry-wrap">
+                <div class="inquiry-title">
+                  <h3>1:1 문의하기</h3>
+                  <p>부산우유에 궁금한 점을 남겨주시면<br>신속하게 답변해 드리겠습니다.</p>
+                </div>
+
+                <div class="privacy-box">
+                  <h4>개인정보 수집 및 이용 동의 <span>(필수)</span></h4>
+                  <p>
+                    부산우유는 고객님의 문의 상담 및 서비스 제공을 위해 아래와 같이 개인정보를 수집 및 이용합니다.
+                  </p>
+                  <ul>
+                    <li><strong>수집 항목 :</strong> 이름, 연락처, 이메일, 문의 내용 등</li>
+                    <li><strong>수집 목적 :</strong> 고객 문의 답변 및 상담, 서비스 이용 안내</li>
+                    <li><strong>보유 기간 :</strong> 문의 처리 완료 후 3년</li>
+                  </ul>
+
+                  <p class="privacy-desc">
+                    고객님은 개인정보 수집 및 이용에 동의하지 않으실 수 있으나, 동의하지 않을 경우 1:1 문의 서비스 이용이 제한됩니다.
+                  </p>
+
+                  <label class="agree-check">
+                    <input type="checkbox">
+                    <span>개인정보 수집 및 이용에 동의합니다. <em>(필수)</em></span>
+                  </label>
+                </div>
+
+                <form class="inquiry-form">
+                  <fieldset>
+                    <div class="form-title">
+                      <div class="form-title-left">
+                        <img src="../img/community/community-support-img/text.svg" alt="">
+                        <h4>문의 작성</h4>
+                      </div>
+                      <p><span>*</span> 표시는 필수 입력 항목입니다.</p>
+                    </div>
+
+                    <div class="form-row">
+                      <label>문의 유형 <span>*</span></label>
+                      <select>
+                        <option>문의 유형을 선택하세요.</option>
+                        <option>제품 문의</option>
+                        <option>배송 문의</option>
+                        <option>결제 문의</option>
+                        <option>기타 문의</option>
+                      </select>
+                    </div>
+
+                    <div class="form-row">
+                      <label>이름 <span>*</span></label>
+                      <input type="text" placeholder="이름을 입력해주세요">
+                    </div>
+
+                    <div class="form-row">
+                      <label>연락처 <span>*</span></label>
+                      <input type="tel" placeholder="010-1234-5678">
+                    </div>
+
+                    <div class="form-row">
+                      <label>이메일 <span>*</span></label>
+                      <input type="email" placeholder="example@email.com">
+                    </div>
+
+                    <div class="form-row">
+                      <label>제목 <span>*</span></label>
+                      <input type="text" placeholder="제목을 입력해주세요">
+                    </div>
+
+                    <div class="form-row textarea-row">
+                      <label>내용 <span>*</span></label>
+                      <div class="textarea-box">
+                        <textarea maxlength="1000" placeholder="문의하실 내용을 입력해주세요"></textarea>
+                        <p>0 / 1000</p>
+                      </div>
+                    </div>
+
+                    <div class="form-row">
+                      <label>파일첨부</label>
+                      <div class="file-box">
+                        <button type="button">파일 선택</button>
+                        <p>최대3개,각 10MB 이하 / 이미지 파일만 가능</p>
+                      </div>
+                    </div>
+                  </fieldset>
+
+                  <div class="reply-box">
+                    <div class="reply-title">
+                      <strong>답변 완료 알림 받기</strong>
+                      <span>(선택사항)</span>
+                    </div>
+
+                    <div class="reply-checks">
+                      <label><input type="checkbox"> SMS 수신</label>
+                      <label><input type="checkbox"> 이메일 수신</label>
+                    </div>
+                  </div>
+
+                  <div class="form-btn">
+                    <button type="reset" class="cancel">취소하기</button>
+                    <button type="submit" class="submit">문의 신청하기</button>
+                  </div>
+
+                  <div class="notice-box">
+                    <strong>안내사항</strong>
+                    <p>문의하신 내용은 운영시간(평일 09:00 ~ 18:00) 내에 순차적으로 답변드리겠습니다.</p>
+                    <p>주말 및 공휴일에 접수된 문의는 익영업일에 처리됩니다.</p>
+                    <p>긴급한 문의사항은 고객센터 051-634-1237로 연락 부탁드립니다.</p>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <a href="#" class="more-btn">더보기 <span>＋</span></a>
+          </div>
+        </div>
+      </section><!-- support-sec -->
+    </div>
+    <footer id="footer">
+      <div class="footer-inner">
+        <h2 class="footer-logo">
+          <img src="../img/main/f-logo.svg" alt="부산우유">
+        </h2>
+
+        <ul class="footer-link">
+          <li><a href="#">개인정보처리방침</a></li>
+          <li><a href="#">영상정보처리기기 운영 · 관리 방침</a></li>
+          <li><a href="#">신용정보 활용체제</a></li>
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#">이메일무단수집거부</a></li>
+          <li><a href="#">사이트맵</a></li>
+        </ul>
+
+        <ul class="footer-sns">
+          <li><a href="https://www.youtube.com/@busanmilk1963"><img src="../img/main/youtube.svg" alt="유튜브"></a></li>
+          <li><a href="https://www.facebook.com/milkbusan"><img src="../img/main/facebook.svg" alt="페이스북"></a></li>
+          <li><a href="https://tv.naver.com/busanmilk"><img src="../img/main/navertv.svg" alt="네이버티비"></a></li>
+          <li><a href="https://smartstore.naver.com/busanmilk"><img src="../img/main/naverstore.svg" alt="네이버"></a></li>
+          <li><a href="https://www.instagram.com/busanmilk_official/"><img src="../img/main/insta.svg" alt="인스타그램"></a></li>
+          <li><a href="https://blog.naver.com/busanmilk60"><img src="../img/main/blog.svg" alt="블로그"></a></li>
+        </ul>
+
+        <div class="footer-info">
+          <p>
+            <span><strong>TEL</strong> 051.634.1237-40</span>
+            <span><strong>FAX</strong> 051.635.5507</span>
+            <span><strong>소비자상담</strong> 080.646.4747</span>
+          </p>
+          <p>우편번호 48477 부산 광역시 남구 우암로362번길 24</p>
+          <p class="copyright">COPYRIGHT©Busan-Gyungnam Dairy Cooperative. All RIGHTS RESERVED</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

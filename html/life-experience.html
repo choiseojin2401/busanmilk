@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>부산우유</title>
+
+  <link rel="icon" href="../img/main/favicon.svg">
+
+  <link rel="stylesheet" href="../css/import.css">
+  <link rel="stylesheet" href="../css/life-experience.css">
+
+  <script defer src="../js/jquery-4.0.0.min.js"></script>
+  <script defer src="../js/swiper-bundle.min.js"></script>
+  <script defer src="../js/common.js"></script>
+</head>
+<body>
+  <div id="wrap">
+    <header id="header">
+      <div class="inner">
+        <h1 class="logo"><a href="main.html"><img src="../img/main/LOGO.svg" alt="부산우유로고"></a></h1>
+
+        <nav class="gnb">
+          <ul>
+            <li>
+              <a href="product-category1.html">제품</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>제품</strong>
+                  <p>신선한 원유로 만든<br>다양한 제품을 만나보세요!</p>
+                  <a href="product-category1.html" class="all-btn">전체 제품 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="product-category1.html">전체 제품 <span>›</span></a></li>
+                  <li><a href="product-category2.html">우유 <span>›</span></a></li>
+                  <li><a href="product-category3.html">가공유 <span>›</span></a></li>
+                  <li><a href="product-category4.html">발효유 <span>›</span></a></li>
+                  <li><a href="product-category5.html">두유 음료 <span>›</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <li>
+              <a href="brand-story.html">브랜드</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>브랜드</strong>
+                  <p>60년을 이어온<br>부산우유의 이야기</p>
+                  <a href="brand-story.html" class="all-btn">브랜드 스토리 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="brand-story.html">브랜드 스토리 <span>›</span></a></li>
+                  <li><a href="brand-heritage.html">브랜드 헤리티지 <span>›</span></a></li>
+                  <li><a href="brand-process.html">생산 공정& 품질 관리 <span>›</span></a></li>
+                  <li><a href="brand-society.html">지역사회와 함께 <span>›</span></a></li>
+                  <li><a href="brand-map.html">오시는 길 <span>›</span></a></li>
+                </ul>
+              </div>            
+            </li>
+
+            <li class="active">
+              <a href="life.html">라이프</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>라이프</strong>
+                  <p>건강한 하루를 시작하는<br>가장 맛있는 선택</p>
+                  <a href="life.html" class="all-btn">라이프 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="life-recipe1.html">우유 레시피 <span>›</span></a></li>
+                  <li><a href="life-experience.html">체험공간 <span>›</span></a></li>
+                  <li><a href="life-subscription.html">정기구독 신청 <span>›</span></a></li>
+                  <li><a href="life-today.html">오늘의 부산우유 <span>›</span></a></li>
+                </ul>
+              </div>
+            </li>
+
+            <li>
+              <a href="community-news.html">커뮤니티</a>
+              <div class="depth2">
+                <div class="depth2-left">
+                  <strong>커뮤니티</strong>
+                  <p>부산우유의 최신 소식과<br>이벤트를 확인하세요</p>
+                  <a href="community-news.html" class="all-btn">부산우유 소식 보기 <span>→</span></a>
+                </div>
+
+                <ul class="depth2-list">
+                  <li><a href="community-news.html">부산우유 소식 <span>›</span></a></li>
+                  <li><a href="community-support.html">고객지원 <span>›</span></a></li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </nav> 
+
+        <div class="util">
+
+          <div class="menu-wrap">
+
+            <button class="menu-btn" type="button">
+              <img src="../img/main/menubar.svg" alt="전체메뉴">
+            </button>
+
+            <div class="all-menu">
+
+              <div class="all-menu-left">
+                <ul>
+                  <li>제품</li>
+                  <li>브랜드</li>
+                  <li>라이프</li>
+                  <li>커뮤니티</li>
+                </ul>
+              </div>
+
+              <div class="all-menu-right">
+
+                <div class="menu-row">
+                  <a href="product-category1.html">전체 제품</a>
+                  <a href="product-category2.html">우유</a>
+                  <a href="product-category3.html">가공유</a>
+                  <a href="product-category4.html">발효유</a>
+                  <a href="product-category5.html">두유 음료</a>
+                </div>
+
+                <div class="menu-row">
+                  <a href="brand-story.html">브랜드 스토리</a>
+                  <a href="brand-heritage.html">브랜드 헤리티지</a>
+                  <a href="brand-process.html">생산 공정 & 품질 관리</a>
+                  <a href="brand-society.html">지역사회와 함께</a>
+                  <a href="brand-map.html">오시는 길</a>
+                </div>
+
+                <div class="menu-row">
+                  <a href="life.html">라이프</a>
+                  <a href="life-recipe1.html">우유 레시피</a>
+                  <a href="life-experience.html">체험 공간</a>
+                  <a href="life-subscription.html">정기구독 신청</a>
+                  <a href="life-today.html">오늘의 부산우유</a>
+                </div>
+
+                <div class="menu-row">
+                  <a href="community-news.html">부산우유 소식</a>
+                  <a href="community-support.html">고객지원</a>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="sub-container life">
+
+      <section id="ex-main-visual">
+
+        <h2>메인배너</h2>
+        <div class="ex-main-benner">
+          <img src="../img/life/life-experience-img/group1069.png" alt="메인배너">
+        </div>
+
+      </section><!--#ex-main-visual-->
+
+      <section id="reservation-step">
+
+        <div class="reservation-inner">
+          <h2>견학 예약 절차</h2>
+
+          <ul class="step-list">
+
+              <li>
+                  <div class="icon">
+                      <img src="../img/life/life-experience-img/application1.png" alt="신청">
+                  </div>
+
+                  <div class="text">
+                      <strong>01 신청</strong>
+                      <p>체험공간 신청서 작성</p>
+                  </div>
+              </li>
+
+              <li>
+                  <div class="icon">
+                      <img src="../img/life/life-experience-img/person1.png" alt="담당자">
+                  </div>
+
+                  <div class="text">
+                      <strong>02 담당자 확인</strong>
+                      <p>신청 내용 확인 및 연락</p>
+                  </div>
+              </li>
+
+              <li>
+                  <div class="icon">
+                      <img src="../img/life/life-experience-img/decide1.png" alt="예약">
+                  </div>
+
+                  <div class="text">
+                      <strong>03 예약 확정</strong>
+                      <p>체험 일정 확정 안내</p>
+                  </div>
+              </li>
+
+              <li>
+                  <div class="icon">
+                      <img src="../img/life/life-experience-img/experience1.png" alt="체험">
+                  </div>
+
+                  <div class="text">
+                      <strong>04 체험시작</strong>
+                      <p>즐거운 체험 참여</p>
+                  </div>
+              </li>
+
+          </ul>
+
+        </div><!--.inner-->
+
+      </section><!--#reservation-step-->
+
+      <section id="program-section">
+        <div class="program-section-inner">
+          <div class="program-box">
+            <h2>프로그램 안내</h2>
+
+            <div class="program-content">
+              <div class="program-item">
+                <img src="../img/life/life-experience-img/rectangle406.png" alt="도심 속 목장 체험">
+
+                <div class="program-text">
+                  <h3>도심 속 목장 체험</h3>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>송아지 교감 체험</li>
+                  </ul>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>먹이주기 체험</li>
+                  </ul>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>목장 이야기 & 우유 이야기</li>
+                  </ul>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>가족과 함께하는 힐링 체험</li>
+                  </ul>
+            
+                </div>
+              </div>
+
+              <div class="program-item reverse">
+                <div class="program-text">
+                  <h3>공장 견학</h3>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>생산라인 관찰</li>
+                  </ul>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>우유 제조과정 이해</li>
+                  </ul>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>품질관리 과정 체험</li>
+                  </ul>
+                  <ul>
+                    <li><img src="../img/life/life-experience-img/cheack_red1.png" alt="체크"></li>
+                    <li>부산우유 제품 시음</li>
+                  </ul>
+    
+                </div>
+
+                <img src="../img/life/life-experience-img/rectangle407.png" alt="공장 견학">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section><!--#program-section-->
+
+      <section id="apply-section">
+
+        <div class="apply-section-inner">
+
+          <form class="apply-box">
+            <h2>신청자 정보</h2>
+
+            <div class="form-grid">
+              <label>
+                <span>이름</span>
+                <input type="text" placeholder="이름을 입력해주세요">
+              </label>
+
+              <label class="phone">
+                <span>연락처</span>
+                <input 
+                  type="text"
+                  class="number-only"
+                  placeholder="'-' 없이 숫자만 입력해주세요"
+                >
+              </label>
+
+              <div class="field">
+                <span>체험 프로그램</span>
+                <div class="check-group">
+                  <label><input type="checkbox"> 도심 속 목장체험</label>
+                  <label><input type="checkbox"> 공장 견학</label>
+                </div>
+              </div>
+
+              <label>
+                <span>희망일</span>
+                <input type="date" name="date">
+              </label>
+
+              <label>
+                <span>참여 인원</span>
+                <select>
+                  <option>인원을 선택해주세요</option>
+                  <option>1명</option>
+                  <option>2명</option>
+                  <option>3명</option>
+                  <option>4명 이상</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="full">
+              <span>문의사항</span>
+              <textarea placeholder="문의사항을 입력해주세요"></textarea>
+            </label>
+
+            <div class="agree">
+              <label for="agree-check">
+                <input type="checkbox" id="agree-check">
+                개인정보 수집 및 이용에 동의합니다.
+              </label>
+
+              <button type="button">자세히 보기 &gt;</button>
+            </div>
+
+            <button type="submit" class="submit-btn">신청하기</button>
+          </form>
+        </div>
+
+      </section><!--#apply-section-->
+
+      <section class="contact-info">
+
+          <div class="info-item">
+
+              <div class="info-icon">
+                  <img src="../img/life/life-experience-img/watch1.png" alt="운영시간">
+              </div>
+
+              <div class="info-text">
+                  <h3>운영 시간</h3>
+                  <p>평일 09 : 00 ~ 17 : 00</p>
+              </div>
+
+          </div>
+
+          <div class="info-item">
+
+              <div class="info-icon">
+                  <img src="../img/life/life-experience-img/sandglass2.png" alt="소요시간">
+              </div>
+
+              <div class="info-text">
+                  <h3>소요 시간</h3>
+                  <p>약 60분</p>
+              </div>
+
+          </div>
+
+          <div class="info-item">
+
+              <div class="info-icon">
+                  <img src="../img/life/life-experience-img/telephone2.png" alt="문의전화">
+              </div>
+
+              <div class="info-text">
+                  <h3>문의 전화</h3>
+                  <p>051-330-6456</p>
+              </div>
+
+          </div>
+
+      </section><!--.contact-info-->
+
+    </div><!--.sub-container life-->
+
+    <footer id="footer">
+      <div class="footer-inner">
+        <h2 class="footer-logo">
+          <img src="../img/main/f-logo.svg" alt="부산우유">
+        </h2>
+
+        <ul class="footer-link">
+          <li><a href="#">개인정보처리방침</a></li>
+          <li><a href="#">영상정보처리기기 운영 · 관리 방침</a></li>
+          <li><a href="#">신용정보 활용체제</a></li>
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#">이메일무단수집거부</a></li>
+          <li><a href="#">사이트맵</a></li>
+        </ul>
+
+        <ul class="footer-sns">
+          <li><a href="https://www.youtube.com/@busanmilk1963"><img src="../img/main/youtube.svg" alt="유튜브"></a></li>
+          <li><a href="https://www.facebook.com/milkbusan"><img src="../img/main/facebook.svg" alt="페이스북"></a></li>
+          <li><a href="https://tv.naver.com/busanmilk"><img src="../img/main/navertv.svg" alt="네이버티비"></a></li>
+          <li><a href="https://smartstore.naver.com/busanmilk"><img src="../img/main/naverstore.svg" alt="네이버"></a></li>
+          <li><a href="https://www.instagram.com/busanmilk_official/"><img src="../img/main/insta.svg" alt="인스타그램"></a></li>
+          <li><a href="https://blog.naver.com/busanmilk60"><img src="../img/main/blog.svg" alt="블로그"></a></li>
+        </ul>
+
+        <div class="footer-info">
+          <p>
+            <span><strong>TEL</strong> 051.634.1237-40</span>
+            <span><strong>FAX</strong> 051.635.5507</span>
+            <span><strong>소비자상담</strong> 080.646.4747</span>
+          </p>
+          <p>우편번호 48477 부산 광역시 남구 우암로362번길 24</p>
+          <p class="copyright">COPYRIGHT©Busan-Gyungnam Dairy Cooperative. All RIGHTS RESERVED</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

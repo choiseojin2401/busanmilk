@@ -1,0 +1,53 @@
+@charset "utf-8";
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root{
+  /* color */
+  --main-color: #e21216;
+  --sub-color: #111111;
+  --text-color : #666666;
+  --point-color: #0d5ea6;
+  --basic-color: #ffffff;
+  
+  /* font */
+  --main-font : 'GmarketSans', sans-serif;
+  --sub-font : 'Google Sans Flex', sans-serif;
+}
+
+*{
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+body {
+  font-family: var(--sub-font);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+table{
+  border-collapse: collapse;
+  width: 100%; 
+}
+ol, ul{
+  list-style: none;
+}
+a{
+  color: #000;
+  text-decoration: none;
+}
+address,em{
+  font-style: normal;
+}
+caption,legend{
+  display: none;
+}
+select,input,fieldset,button{
+  border: 0;
+}
+img{
+  vertical-align: top;
+  border: 0;
+}

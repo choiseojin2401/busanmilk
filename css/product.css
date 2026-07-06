@@ -1,0 +1,521 @@
+@charset "utf-8";
+
+/* =========================
+   Product Category Page
+========================= */
+
+.sub-container.product-category .pd-visual {
+  margin-top: 30px;
+}
+
+.sub-container.product-category .pd-banner {
+  max-width: 1700px;
+  width: 100%;
+  height: 720px;
+  margin: 0 auto;
+  border-radius: 30px;
+  overflow: hidden;
+  position: relative;
+}
+
+.sub-container.product-category .pd-banner .swiper-wrapper,
+.sub-container.product-category .pd-banner .swiper-slide {
+  height: 100%;
+}
+
+.sub-container.product-category .pd-banner .swiper-slide {
+  overflow: hidden;
+}
+
+.sub-container.product-category .pd-banner .swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sub-container.product-category .pd-banner .swiper-pagination {
+  position: absolute;
+  left: 50%;
+  bottom: 25px;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.sub-container.product-category .pd-banner .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: var(--basic-color);
+  opacity: 0.7;
+  transition: all .3s;
+}
+
+.sub-container.product-category .pd-banner .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+.sub-container.product-category .pd-category {
+  margin: 25px 0 80px;
+}
+
+.sub-container.product-category .pd-category-list {
+  width: 1200px;
+  height: 70px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(102, 102, 102, 0.2);
+  border-radius: 50px;
+  background: #fff;
+}
+
+.sub-container.product-category .pd-category-list li {
+  flex: 1;
+  position: relative;
+}
+
+.sub-container.product-category .pd-category-list li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 1px;
+  height: 28px;
+  background: #e5e5e5;
+  transform: translateY(-50%);
+}
+
+.sub-container.product-category .pd-category-list li a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #666;
+  transition: 0.3s;
+}
+
+.sub-container.product-category .pd-category-list li.active a,
+.sub-container.product-category .pd-category-list li a:hover {
+  color: var(--main-color);
+}
+
+.sub-container.product-category .pd-product {
+  padding-bottom: 100px;
+  margin-bottom: 250px;
+}
+
+.sub-container.product-category .pd-product .inner {
+  width: 1400px;
+  margin: 0 auto;
+}
+
+.sub-container.product-category .pd-product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 56px;
+}
+
+.sub-container.product-category .pd-product-item {
+  width: 320px;
+  text-align: center;
+}
+
+.sub-container.product-category .pd-product-thumb {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 18px;
+  border: 1px solid #E5E7EB;
+  border-radius: 30px;
+  background: #fff;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.sub-container.product-category .pd-product-thumb img {
+  display: block;
+  max-width: 80%;
+  max-height: 240px;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+.sub-container.product-category .pd-product-item:hover .pd-product-thumb img {
+  transform: scale(1.05);
+}
+
+.sub-container.product-category .pd-product-name {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #111;
+}
+
+.sub-container.product-category .pd-empty {
+  visibility: hidden;
+}
+
+
+/* =========================
+   Product Detail Page
+========================= */
+
+.sub-container.product-detail.pd-visual .inner,
+.product-info .inner,
+.nutrition .inner,
+.related-product .inner {
+  width: 1400px;
+  margin: 0 auto;
+  display: block;
+}
+
+.sub-container.product-detail.pd-visual {
+  position: relative;
+  padding: 30px 0 180px;
+}
+
+.sub-container.product-detail.pd-visual .inner {
+  position: relative;
+}
+
+.sub-container.product-detail.pd-visual .pd-location {
+  font-size: 14px;
+  color: #666;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.sub-container.product-detail.pd-visual .pd-location span {
+  margin: 0 6px;
+}
+
+.sub-container.product-detail.pd-visual .pd-title-wrap {
+  text-align: center;
+  padding-top: 60px;
+  margin-bottom: 60px;
+  font-family: var(--main-font);
+}
+
+.sub-container.product-detail.pd-visual .pd-title-wrap h2 {
+  margin-bottom: 12px;
+  font-size: 45px;
+  font-weight: 800;
+  color: #253858;
+}
+
+.sub-container.product-detail.pd-visual .pd-title-wrap p {
+  font-size: 22px;
+  color: #666;
+}
+
+.sub-container.product-detail.pd-visual .pd-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 90px;
+}
+
+.sub-container.product-detail.pd-visual .pd-img {
+  width: 500px;
+  height: 600px;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-right: 212px;
+  background: #fff;
+  box-shadow: 10px 10px 20px rgba(0,0,0,0.06);
+  transform: translateY(-30px);
+}
+
+.sub-container.product-detail.pd-visual .pd-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sub-container.product-detail.pd-visual .pd-point {
+  width: 700px;
+}
+
+.sub-container.product-detail.pd-visual .point-item {
+  display: flex;
+  gap: 20px;
+  padding: 32px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.sub-container.product-detail.pd-visual .point-item:first-child {
+  padding-top: 0;
+}
+
+.sub-container.product-detail.pd-visual .point-item:last-child {
+  border-bottom: none;
+}
+
+.sub-container.product-detail.pd-visual .point-item span,
+.sub-container.product-detail.pd-visual .point-item h3 {
+  font-family: var(--main-font);
+}
+
+.sub-container.product-detail.pd-visual .point-item span {
+  min-width: 60px;
+  font-size: 40px;
+  font-weight: 800;
+  color: #e21216;
+  line-height: 1;
+}
+
+.sub-container.product-detail.pd-visual .point-item h3 {
+  margin-bottom: 15px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #111;
+}
+
+.sub-container.product-detail.pd-visual .point-item p {
+  font-size: 21px;
+  line-height: 30px;
+  color: #111;
+  word-break: keep-all;
+  font-family: var(--sub-font);
+}
+
+
+/* 제품정보 */
+
+.product-info .section-title,
+.nutrition .section-title,
+.related-product .section-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: #2D3C59;
+}
+
+.product-info .section-title {
+  margin-bottom: 55px;
+  margin-left: 140px;
+}
+
+.product-info .info-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-info .info-img {
+  width: 356px;
+  height: 434px;
+  flex-shrink: 0;
+  border: 1px solid #E5E7EB;
+  border-radius: 30px;
+  margin-left: 130px;
+}
+
+.product-info .info-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-info .info-table {
+  width: 830px;
+  height: 436px;
+  border-top: 1px solid #666;
+  border-bottom: 1px solid #666;
+}
+
+.product-info .info-table dl {
+  display: flex;
+  align-items: flex-start;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.product-info .info-table dl:first-child {
+  padding-top: 10px;
+}
+
+.product-info .info-table dl:last-child {
+  border-bottom: none;
+}
+
+.product-info .info-table dl:last-child dt,
+.product-info .info-table dl:last-child dd {
+  padding-bottom: 70px;
+}
+
+.product-info .info-table dt {
+  width: 150px;
+  padding: 25px 0;
+  margin-left: 23px;
+  font-size: 26px;
+  font-weight: 700;
+  font-family: var(--main-font);
+  color: #111;
+}
+
+.product-info .info-table dd {
+  flex: 1;
+  padding: 27px 0;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #111;
+}
+
+
+/* 영양정보 */
+
+.nutrition {
+  margin-top: 200px;
+}
+
+.nutrition .nutrition-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 5px;
+}
+
+.nutrition .nutrition-head .section-title {
+  margin-left: 140px;
+}
+
+.nutrition .nutrition-head span {
+  font-size: 24px;
+  color: #666;
+  margin-right: 120px;
+}
+
+.nutrition .nutrition-table {
+  width: 1160px;
+  margin-left: 150px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  border-top: 1px solid #666;
+  border-bottom: 1px solid #666;
+}
+
+.nutrition .nutrition-table td {
+  height: 68px;
+  border-right: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E5E7EB;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+}
+
+.nutrition .nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+
+.nutrition .nutrition-table td:last-child {
+  border-right: none;
+}
+
+.nutrition .nutrition-table td:nth-child(1),
+.nutrition .nutrition-table td:nth-child(3) {
+  width: 35%;
+  background-color: #F8F9FA;
+}
+
+.nutrition .nutrition-table td:nth-child(2),
+.nutrition .nutrition-table td:nth-child(4) {
+  width: 15%;
+}
+
+.nutrition .nutrition-txt {
+  width: 1160px;
+  margin: 15px auto 0;
+  text-align: right;
+  font-size: 24px;
+  color: #666;
+}
+
+
+/* 연관제품 */
+
+.related-product {
+  margin-top: 300px;
+}
+
+.related-product .section-title {
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.related-product .related-list {
+  display: flex;
+  justify-content: center;
+  gap: 110px;
+}
+
+.related-product .related-list .item {
+  text-align: center;
+}
+
+.related-product .related-list .thumb {
+  width: 380px;
+  height: 380px;
+  border: 1px solid #e5e5e5;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.related-product .related-list .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+.related-product .related-list .item:hover img {
+  transform: scale(1.03);
+}
+
+.related-product .related-list p {
+  margin-top: 24px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #222;
+}
+
+.related-product .btn-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 170px;
+  height: 40px;
+  margin: 80px auto 386px;
+  border-radius: 50px;
+  background: #e60012;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.related-product .btn-list span {
+  margin-left: 24px;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.related-product .btn-list:hover {
+  opacity: 0.65;
+}
+
+.blind {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
